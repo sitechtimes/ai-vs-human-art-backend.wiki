@@ -1,3 +1,4 @@
+In express, alongside the `models` and `routes`, functions are called to initiate, return, or call data. When someone on the frontend wants data or is giving data, they put in routes which call these `controller` functions.
 # authController
 This file contains all of the functions necessary for user data and data management. This includes:
 * `register`, which creates a user with a unique email and valid username/role, with bcrypt hashing.
