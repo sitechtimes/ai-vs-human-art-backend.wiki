@@ -9,3 +9,15 @@ This file contains all of the functions necessary for user data and data managem
 * `self`, which returns your own user
 * `user`, which returns user data using ID
 * `highScoreUpdate`, which takes a high score and permanently saves it to a userID
+# gameController
+This file contains functions necessary to allow the game function.
+* `saveGame` creates games and assigns them an id, which is for data parsing purposes.
+# itemController
+This file contains functions necessary for pictures to load
+* `fetchArtData`, which grabs all of the art data. This function is only used so that all of the other functions can function using it.
+* `displayGallery`, which parses all of the art data in JSON
+* `uploadProfilePicture`, which updates a user's profile picture by uploading them through Cloudinary  with a certain transformation in a special `profile_picture` folder, and then associates that bucket link with the user's MongoDB data.
+* `grabImages`, which takes type and fulldata queries to return images based on their type (ai or human).
+* `grabRandomImage`, which works similarly to `grabImages` except it randomly selects a single image.
+* `grabImageByTag`, which also works like `grabImages` with a parameter called `tag` (eg: Realistic, Anime), which grabs images through said tag.
+* `uploadManyImages`, which allows a large amount of images to be uploadded at once by utitlizing Cloudinary's `upload_stream`.
