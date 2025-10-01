@@ -1,3 +1,4 @@
+Middleware are files that run in the 'middle' between access from frontend to backend. They usually verify if the right user is allowed into a certain route, or if no errors occur while the route is being handled.
 # admin
 This middleware contains the `adminMiddleware` function, which verifies access tokens, grabs a user, and makes sure they have the right permissions before letting them past. This is used for specific URLs.
 # auth
