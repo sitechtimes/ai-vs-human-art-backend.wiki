@@ -1,3 +1,4 @@
+Models are basic objects that are defined with types, where most requests will exchange this 'type'.
 In Mongoose/MongoDB, any explicitly stated models (named `Schema`s) need to be created and declared with their data types and certain options.
 # artModel
 The `artModel` contains the schema for `art`, which includes an object made up of its string source (link), a boolean containing whether or not it is ai, and a name attributed to it (that isn't necessary).
