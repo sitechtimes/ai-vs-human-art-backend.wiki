@@ -1,4 +1,4 @@
-Routes in express are the exact URLs that the frontend will touch, alongside certain requests. Each Route has its own aptly named controller function and sometimes a middleware function, to verify that a proper user is accessing the right endpoint.
+Routes in express are the exact URLs that the frontend will touch, alongside certain requests. Each Route has its own aptly named [[Controller]] function and sometimes a [[Middleware]] function, to verify that a proper user is accessing the right endpoint.
 # Auth
 The Auth Routes include
 - `register`, `login`, and `logout`
