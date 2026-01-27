@@ -1,0 +1,1 @@
+Written, coded, vibecoded, observed, drawn, constructed by @RichardM1337
